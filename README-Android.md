@@ -96,12 +96,60 @@ Some places have more detail than others:
 
 TaxWidget isn't in the Google Play Store. You need Android 9 or later on a 64-bit ARM phone, which covers most recent ones. It doesn't need Google Play services.
 
-1. On your phone, open the [latest release](https://github.com/Fjlehner/TaxWidget/releases/latest) and download the file ending in `.apk`.
+There are two ways to install it. Obtainium takes a few more steps the first time, but it can tell you when a new version is out.
+
+### With Obtainium (gets updates)
+
+[Obtainium](https://github.com/ImranR98/Obtainium) is a free app that installs and updates apps from the pages where they're released. It's made by someone else, not by TaxWidget.
+
+**First, get Obtainium.** On your phone, open [Obtainium's latest release](https://github.com/ImranR98/Obtainium/releases/latest). Under **Assets**, download `app-arm64-v8a-release.apk`, then open it to install. Android may ask you to allow installs from your browser or files app. If Obtainium shows a welcome message or a note when it opens, read it and tap **Okay**.
+
+**Then copy this address:**
+
+```text
+https://github.com/Fjlehner/TaxWidget
+```
+
+**And follow these steps:**
+
+1. Open Obtainium and tap **Add**.
+
+   <img src="images/android/install/1-tap-add.png" width="480" alt="Step 1: Obtainium's first screen, with the Add button at the bottom right circled">
+
+2. Paste the address into **App source URL**, then tap **+**. Leave the settings below it alone.
+
+   <img src="images/android/install/2-paste-the-address.png" width="480" alt="Step 2: the Add app screen, with TaxWidget's address pasted in the App source URL box and the plus button beside it. Leave the settings below it alone.">
+
+3. Obtainium finds TaxWidget. Tap **Install**.
+
+   <img src="images/android/install/3-tap-install.png" width="480" alt="Step 3: Obtainium has found TaxWidget and its latest version, with the Install button at the bottom right circled">
+
+4. The first time, Android asks for permission. Turn on **Allow from this source**, then go back.
+
+   <img src="images/android/install/4-allow-obtainium.png" width="480" alt="Step 4: Android's Install unknown apps screen, with the switch that lets Obtainium install apps circled. Android asks this once.">
+
+5. Android asks if you want to install TaxWidget. Tap **Install**. If it doesn't ask, tap **Install** in Obtainium once more.
+
+   <img src="images/android/install/5-confirm.png" width="480" alt="Step 5: Android asks whether you want to install TaxWidget, with Install circled. If it doesn't appear, tap Install in Obtainium once more.">
+
+6. That's it. Tap TaxWidget's icon in the list to open it.
+
+   <img src="images/android/install/6-done.png" width="480" alt="Step 6: TaxWidget in Obtainium's list of apps. Tap its icon to open it.">
+
+**To update later,** open Obtainium and pull down on the list to check for new versions. If there's one for TaxWidget, tap TaxWidget, then **Update**. Your receipts stay on your phone.
+
+Already installed TaxWidget yourself? Follow the same steps. Obtainium will recognize the version you have.
+
+### Without Obtainium
+
+1. On your phone, open TaxWidget's [latest release](https://github.com/Fjlehner/TaxWidget/releases/latest) and download the file ending in `.apk`.
 2. Open it. Android may ask you to allow installs from your browser or files app.
 
-**To get updates,** add `https://github.com/Fjlehner/TaxWidget` to [Obtainium](https://obtainium.imranr.dev/), a free app that watches for new releases. You can also download each new version yourself and install it over the old one, which keeps your receipts.
+To update, download the new version and install it over the old one, which keeps your receipts.
 
-**To check a download,** compare it with the SHA-256 on its release page. Every version is signed with the certificate that has this SHA-256 fingerprint:
+### Check a download
+
+To check a file you downloaded, compare it with the SHA-256 on its release page. Every version is signed with the certificate that has this SHA-256 fingerprint:
 
 ```text
 41:AC:43:76:7C:E0:8F:78:52:EC:0A:70:A0:E3:AB:4B:F6:CF:84:12:97:CF:FC:44:6B:F3:E6:4B:C8:5B:A2:45
