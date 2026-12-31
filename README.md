@@ -1,8 +1,9 @@
-# TaxWidget privacy policy
+# TaxWidget iOS Privacy Policy
 
 *Last updated: December 30, 2026*
 
-TaxWidget reads your receipts on your iPhone and shows which governments got your tax money. It has no accounts, ads or tracking, and it doesn't send your receipts to the developer or anyone else.
+TaxWidget reads your Colorado receipts on your iPhone and shows which governments got your tax money. 
+It has no accounts, ads or tracking, and it doesn't send your receipts to the developer or anyone else.
 
 ## What stays on your iPhone
 
@@ -12,27 +13,30 @@ TaxWidget reads your receipts on your iPhone and shows which governments got you
 
 TaxWidget doesn't save receipt photos or PDFs. It reads them on your iPhone and doesn't keep the names, addresses or card numbers printed on them as separate details. If a scan puts one of these in a store or item name, you can change it before saving. When you share a receipt from another app, a temporary copy is held on your iPhone while it is read, then deleted. If reading is interrupted, that copy is dealt with the next time you open TaxWidget.
 
-On iPhones that support it, Apple's built-in AI model helps sort the items. It runs on your iPhone.
+On iPhones that support it, Apple's built-in AI model helps sort the items. It runs on your iPhone and doesn't require an active internet connection for functionality. 
 
 ## What leaves your iPhone
 
 Only what you choose to send:
 
 - **Backup files** go where you save them. They list your receipts, city and districts, and aren't protected by a password.
-- **Images you share** go to the app or person you pick.
+- **Images you share** go to the app or person you pick. 
 - **Links** to official sources open in your browser, and those websites have their own privacy policies.
 
-If you back up your iPhone to iCloud or a computer, Apple may include TaxWidget's data in that backup.
+If you back up your iPhone to iCloud or a computer, Apple may include TaxWidget's data in that backup. f
 
 ## Permissions
 
+Mandatory:
 - **Camera:** to scan receipts.
 - **Photos:** you pick which photo to read. TaxWidget can add an image to your photos only when you choose to save one.
+Optional: 
 - **Notifications:** for reminders about coming tax changes, if you turn them on. They are scheduled on your iPhone.
 
 ## Beta testing and Apple
 
-If you test TaxWidget through TestFlight, Apple gives the developer crash reports, basic usage and device details, and any feedback or screenshots you send. Apple may also share crash reports from the App Store version if you allow it in your iPhone's settings. [Apple's privacy policy](https://www.apple.com/legal/privacy/) covers how Apple handles this.
+If you test TaxWidget through TestFlight, Apple gives the developer crash reports, basic usage and device details, and any feedback or screenshots you send. Apple may also share crash reports from the App Store version if you allow it in your iPhone's settings. (direct users on where to find these settings and explain what they do) 
+[Apple's privacy policy](https://www.apple.com/legal/privacy/) covers how Apple handles this.
 
 ## Deleting your data
 
@@ -44,10 +48,10 @@ Backup files and images you saved or shared elsewhere have to be deleted there.
 
 ## Children
 
-TaxWidget isn't directed at children, and the developer doesn't knowingly collect information from them.
+TaxWidget isn't directed at children, and the developer doesn't collect information from them.
 
 ## Changes and questions
 
-Changes to this policy will be posted here with a new date.
+Changes to this policy will be posted here with a new date and users will see a prompt in the app. 
 
 For questions, open an issue in this GitHub repository. Issues are public, so please don't include receipts or personal information.
