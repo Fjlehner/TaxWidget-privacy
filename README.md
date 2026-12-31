@@ -25,19 +25,25 @@ Only what you choose to send:
 - **Images you share** go to the app or person you pick. 
 - **Links** to official sources open in your browser, and those websites have their own privacy policies.
 
-If you back up your iPhone to iCloud or a computer, Apple may include TaxWidget's data in that backup. f
+If you back up your iPhone to iCloud or a computer, Apple may include TaxWidget's data in that backup.
 
 ## Permissions
 
-Mandatory:
+You can use TaxWidget without allowing any of these. Without the camera, you can still import a photo or PDF, share a receipt from another app, or type one in.
+
 - **Camera:** to scan receipts.
 - **Photos:** you pick which photo to read. TaxWidget can add an image to your photos only when you choose to save one.
-Optional: 
 - **Notifications:** for reminders about coming tax changes, if you turn them on. They are scheduled on your iPhone.
 
 ## Beta testing and Apple
 
-If you test TaxWidget through TestFlight, Apple gives the developer crash reports, basic usage and device details, and any feedback or screenshots you send. Apple may also share crash reports from the App Store version if you allow it in your iPhone's settings. (direct users on where to find these settings and explain what they do) 
+If you test TaxWidget through TestFlight, Apple gives the developer crash reports, basic usage and device details, and any feedback or screenshots you send. Apple may also share crash reports from the App Store version if you allow it in your iPhone's settings.
+
+To see or change those settings, open **Settings > Privacy & Security > Analytics & Improvements** on your iPhone:
+
+- **Share iPhone Analytics** sends Apple reports about how your iPhone and its apps are working. If you have an Apple Watch, it's called **Share iPhone & Watch Analytics**.
+- **Share With App Developers** lets Apple pass crash and usage information about an app to that app's developer.
+
 [Apple's privacy policy](https://www.apple.com/legal/privacy/) covers how Apple handles this.
 
 ## Deleting your data
@@ -54,6 +60,6 @@ TaxWidget isn't directed at children, and the developer doesn't collect informat
 
 ## Changes and questions
 
-Changes to this policy will be posted here with a new date and users will see a prompt in the app. 
+Changes to this policy will be posted here with a new date.
 
 For questions, open an issue in this GitHub repository. Issues are public, so please don't include receipts or personal information.
