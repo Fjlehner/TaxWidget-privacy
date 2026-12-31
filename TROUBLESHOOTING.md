@@ -101,7 +101,7 @@ Backup files list your stores, dates and items and aren't locked with a password
 
 Please include:
 - your phone model, and its iOS or Android version
-- the TaxWidget version, which TestFlight or Obtainium shows
+- the TaxWidget version, which is at the bottom of the app's home screen (if it isn't there, look in TestFlight or Obtainium)
 - what you did, what you expected and what happened
 - the exact words of any message
 
