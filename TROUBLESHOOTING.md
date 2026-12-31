@@ -95,7 +95,8 @@ Backup files list your stores, dates and items and aren't locked with a password
 
 ## Still stuck?
 
-- **Either app:** [open an issue](https://github.com/Fjlehner/TaxWidget-privacy/issues). You need a free GitHub account, and **issues are public**.
+- **Either app:** fill out the [feedback form](https://docs.google.com/forms/d/e/1FAIpQLSc7H9sAro3C6HwTCr8e5tagX2u8ehcqfQTK7Il7Is0xuiSMGw/viewform). It goes to the developer, not the public, and you don't need an account.
+- **Either app, in public:** [open an issue](https://github.com/Fjlehner/TaxWidget-privacy/issues). You need a free GitHub account, and **issues are public**.
 - **iOS:** you can also open TestFlight, choose TaxWidget and tap **Send Beta Feedback**. That goes to the developer, not the public.
 
 Please include:
@@ -104,7 +105,7 @@ Please include:
 - what you did, what you expected and what happened
 - the exact words of any message
 
-**Don't post receipts or backup files.** If a screenshot helps, cover names, addresses, card numbers and anything else you wouldn't want public.
+**Don't send receipts or backup files.** If a screenshot helps, cover names, addresses, card numbers and anything else you wouldn't want public.
 
 ---
 

@@ -55,6 +55,10 @@ TaxWidget doesn't collect crash reports. Your phone may keep its own record of a
 
 Open a receipt and tap **Delete receipt**. Uninstalling the app removes all of its data from your phone. Backup files and images you saved or shared elsewhere stay there until you delete them.
 
+## Feedback form
+
+The [feedback form](https://docs.google.com/forms/d/e/1FAIpQLSc7H9sAro3C6HwTCr8e5tagX2u8ehcqfQTK7Il7Is0xuiSMGw/viewform) is a Google Form that opens in your browser. It's optional and separate from the app, which adds nothing to it. The developer gets the answers you type, such as your phone model, and your email address only if you enter it. They're used to fix and improve TaxWidget and to reply to you. Google stores them, and [Google's privacy policy](https://policies.google.com/privacy) covers how it handles them.
+
 ## Children
 
 TaxWidget isn't directed at children, and the developer doesn't collect information from them.
@@ -63,4 +67,4 @@ TaxWidget isn't directed at children, and the developer doesn't collect informat
 
 Changes to this policy will be posted here with a new date.
 
-For questions, open an issue in this GitHub repository. Issues are public, so please don't include receipts or personal information.
+For questions, use the [feedback form](https://docs.google.com/forms/d/e/1FAIpQLSc7H9sAro3C6HwTCr8e5tagX2u8ehcqfQTK7Il7Is0xuiSMGw/viewform). You can also open an issue in this GitHub repository. Issues are public, so please don't include receipts or personal information.

@@ -172,7 +172,7 @@ Your receipts are read on your phone. There are no accounts, ads or tracking, an
 
 Something not working? See [Troubleshooting](TROUBLESHOOTING.md).
 
-Found a mistake? [Open an issue](https://github.com/Fjlehner/TaxWidget-privacy/issues). Issues are public, so please don't include receipts or personal information.
+Found a mistake or have an idea? Fill out the [feedback form](https://docs.google.com/forms/d/e/1FAIpQLSc7H9sAro3C6HwTCr8e5tagX2u8ehcqfQTK7Il7Is0xuiSMGw/viewform). It goes to the developer and doesn't need an account. You can also [open an issue](https://github.com/Fjlehner/TaxWidget-privacy/issues) on GitHub, but issues are public. Either way, please don't include receipts or personal information.
 
 ---
 
