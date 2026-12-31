@@ -1,78 +1,12 @@
-# TaxWidget for iOS
+# TaxWidget
 
-**See where the sales tax on your Colorado receipts goes, what changed, and who approved it.**
+**See where the taxes on your Colorado receipts go, and who approved them.**
 
-TaxWidget is an iPhone app that reads a receipt and splits the tax between the state, county, city and special districts that got it. Then it shows how the rates have changed since 2008, which law or ballot measure changed them, and how your own state legislators voted.
+Pick your phone:
 
-> **Beta status:** the first test version is with Apple for review. The public TestFlight link will be posted here once testing opens.
+| | What it does | Privacy policy |
+|---|---|---|
+| **iPhone** | [TaxWidget for iOS](ABOUT-iOS.md) | [iOS privacy policy](README.md) |
+| **Android** | [TaxWidget for Android](ABOUT-Android.md) | [Android privacy policy](PRIVACY-Android.md) |
 
-<p align="center"><img src="images/1-overview.png" width="560" alt="TaxWidget's home screen: $101.63 in taxes on four sample receipts, split by who got it, with a Home Screen widget beside it"></p>
-
-## What it does
-
-### Breaks down every receipt
-
-Scan a paper receipt, import a photo or PDF, or share one from another app. TaxWidget reads it, lets you fix anything it got wrong, and checks the tax you were charged against the rates on that date. Charges the state formally calls fees, such as the Retail Delivery Fee, are shown on their own. In its own wording, the app strikes out that word and adds another: ~~fee~~ tax.
-
-### Shows why you're paying more
-
-Compare a receipt with any year back to 2008: same items, same prices, different taxes. Each change comes with its start date, what brought it about, its alleged purpose and a source. Lost buying power from inflation is shown separately.
-
-| Every receipt, broken down | Why am I paying more? |
-|:---:|:---:|
-| <img src="images/2-receipt.png" width="400" alt="A sample Denver receipt with $82.57 in taxes, split between the state, the city and two districts"> | <img src="images/3-history.png" width="400" alt="The same receipt compared with 2008: $12.86 more tax, with each change listed"> |
-
-### Tells you who voted for it
-
-Pick your state House and Senate districts, with no address needed. For the state laws it covers, TaxWidget shows how your senator and representative voted, whether they sponsored the bill, and which governor signed it. If yours wasn't in office yet, it shows who held the seat. For local taxes, it shows what voters decided and, where records were found, how the city council or county board voted.
-
-| Did yours vote for it? | Who held the seat then? |
-|:---:|:---:|
-| <img src="images/4-votes.png" width="400" alt="The law behind the Retail Delivery Fee, with one no vote and one yes vote highlighted in red"> | <img src="images/9-who-voted.png" width="400" alt="The votes on the ammunition excise tax, including the representative who held the seat at the time"> |
-
-### Warns you about what's next
-
-See the tax changes coming in 2027 for your city and statewide, and what your own receipts would cost at the new rates. You can turn on a reminder before each change.
-
-<p align="center"><img src="images/6-changes.png" width="400" alt="Wheat Ridge's sales tax on $100 rising from $8.00 to $9.75 in January 2027 and $10.08 in July 2027"></p>
-
-### Adds it all up
-
-See your total by month or year, what each tax has cost you, and which months cost the most. A Home Screen widget keeps the total in view.
-
-| What did each tax cost you? | How much did you pay in May? |
-|:---:|:---:|
-| <img src="images/7-each-tax.png" width="400" alt="Each tax added since 2008 and what it cost across the sample receipts"> | <img src="images/10-months.png" width="400" alt="A chart of the tax paid in each month of 2026, using sample receipts"> |
-
-### Lets you say thanks
-
-Make a sarcastic thank-you image for the legislators who backed a tax, or the governor who signed it. Images never show the store, date or items on your receipts, and nothing is posted unless you share it.
-
-| Send them your thanks | And list every gift |
-|:---:|:---:|
-| <img src="images/8a-thank-you.png" width="400" alt="A sample thank-you image addressed to a senator and a representative"> | <img src="images/8b-thank-you-laws.png" width="400" alt="The next image in the set, listing three laws and how each legislator voted or sponsored"> |
-
-## Cities covered so far
-
-Arvada, Aspen, Aurora, Boulder, Centennial, Colorado Springs, Denver, Fort Collins, Greeley, Lakewood, Longmont, Loveland, Pueblo, Thornton, Westminster, Wheat Ridge and Windsor.
-
-## Where the facts come from
-
-Tax rates, laws, votes and election results come from public records, mainly the Colorado Department of Revenue, the Colorado General Assembly and the cities themselves, with some from news reports. The app links to its sources. When something couldn't be confirmed, it says so.
-
-## Your privacy
-
-Your receipts are read on your iPhone. There are no accounts, ads or tracking, and your receipts aren't sent to the developer. Read the [iOS privacy policy](README.md).
-
-## Good to know
-
-- It needs an iPhone with iOS 17 or later. This page and its screenshots cover the iOS version only. There is no Android version yet.
-- It tracks taxes on what you buy. It isn't for business expenses or filing tax returns.
-- Receipts don't always show every tax. Some, such as the state's cigarette and nicotine taxes, are built into the price. TaxWidget names those without guessing an amount.
-- It's a beta, so expect mistakes. Check anything important against the official source.
-
-Found a mistake, or want your city added? [Open an issue](https://github.com/Fjlehner/TaxWidget-privacy/issues). Issues are public, so please don't include receipts or personal information.
-
----
-
-*TaxWidget is not a government app and isn't affiliated with the State of Colorado or any city or county. All screenshots use sample receipts, and the legislators shown are examples.*
+The [code](https://github.com/Fjlehner/TaxWidget) is open source.
