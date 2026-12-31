@@ -170,6 +170,8 @@ Your receipts are read on your phone. There are no accounts, ads or tracking, an
 - It's a beta, so expect mistakes. Check anything important against the official source.
 - The [code](https://github.com/Fjlehner/TaxWidget) is open source.
 
+Something not working? See [Troubleshooting](TROUBLESHOOTING.md).
+
 Found a mistake? [Open an issue](https://github.com/Fjlehner/TaxWidget-privacy/issues). Issues are public, so please don't include receipts or personal information.
 
 ---

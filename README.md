@@ -9,4 +9,6 @@ Pick your phone:
 | **iPhone** | [TaxWidget for iOS](README-iOS.md) | [iOS privacy policy](PRIVACY-iOS.md) |
 | **Android** | [TaxWidget for Android](README-Android.md) | [Android privacy policy](PRIVACY-Android.md) |
 
+Something not working? See [Troubleshooting](TROUBLESHOOTING.md).
+
 The [code](https://github.com/Fjlehner/TaxWidget) is open source.

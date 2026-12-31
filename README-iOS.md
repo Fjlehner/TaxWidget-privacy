@@ -90,6 +90,8 @@ Your receipts are read on your iPhone. There are no accounts, ads or tracking, a
 - Receipts don't always show every tax. Some, such as the state's cigarette and nicotine taxes, are built into the price. TaxWidget names those without guessing an amount.
 - It's a beta, so expect mistakes. Check anything important against the official source.
 
+Something not working? See [Troubleshooting](TROUBLESHOOTING.md).
+
 Found a mistake? [Open an issue](https://github.com/Fjlehner/TaxWidget-privacy/issues). Issues are public, so please don't include receipts or personal information.
 
 ---
