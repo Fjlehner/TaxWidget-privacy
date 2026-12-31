@@ -8,13 +8,13 @@ Using an iPhone? See [TaxWidget for iOS](README-iOS.md).
 
 > **Early test version:** there's no download yet. When there is one, it will be linked here.
 
-<p align="center"><img src="images/android/1-overview.png" width="560" alt="TaxWidget's Android home screen: $105.75 in taxes on four sample receipts, split by who got it"></p>
+<p align="center"><img src="images/android/1-overview.png" width="560" alt="TaxWidget's Android home screen: a tax change coming to Wheat Ridge and $123.54 in taxes on six sample receipts, with a home screen widget beside it"></p>
 
 ## What it does
 
 ### Breaks down every receipt
 
-Take a picture of a receipt, choose a photo or PDF, or type it in. TaxWidget checks the tax you were charged against the rates on that date. Charges the state formally calls fees, such as the Retail Delivery Fee, are shown on their own. In its own wording, the app strikes out that word and adds another: ~~fee~~ tax.
+Take a picture of a receipt, choose a photo or PDF, share one from another app, or type it in. TaxWidget checks the tax you were charged against the rates on that date. Charges the state formally calls fees, such as the Retail Delivery Fee, are shown on their own. In its own wording, the app strikes out that word and adds another: ~~fee~~ tax.
 
 You can fix anything it got wrong before saving.
 
@@ -28,22 +28,45 @@ Gas and diesel are taxed by the gallon, and most receipts don't list it. TaxWidg
 
 <p align="center"><img src="images/android/3-fuel.png" width="400" alt="A sample gas receipt with $6.04 in taxes inside a $44.99 purchase"></p>
 
-### Shows who approved it
+### Shows why you're paying more
 
-For the state charges it covers, TaxWidget shows when each one started, what brought it about, its alleged purpose and a source. Where the records were found, it also shows the House and Senate totals, the voters' decision and the governor who signed it.
+Compare a receipt with any earlier year back to 2008: same items, same prices, different taxes. Each change comes with its start date, what brought it about, its alleged purpose and a source. Lost buying power from inflation is shown separately.
 
-<p align="center"><img src="images/android/5-law.png" width="400" alt="The law behind the Firearms and Ammunition Excise Tax, with the House, Senate and voter results"></p>
+<p align="center"><img src="images/android/7-history.png" width="400" alt="The sample Denver receipt compared with 2008: $12.86 more tax, with each change listed"></p>
 
-Pick your state House and Senate districts, and it also shows how your own legislators voted, and who held the seat before them.
+### Tells you who voted for it
 
-### And more
+Pick your state House and Senate districts, with no address needed. For the state laws it covers, TaxWidget shows how your senator and representative voted, whether they sponsored the bill, and which governor signed it. If yours wasn't in office yet, it shows who held the seat. For local taxes, it shows what voters decided and, where records were found, how the city council or county board voted.
 
-- **What changed:** compare a receipt with any earlier year back to 2008, with what inflation did to $100.
-- **Coming tax changes** for your city, with reminders a week and a day before if you want them.
-- **Totals by month and year,** and what each tax has cost you.
-- **Thank-you images** for the politicians who backed these laws, ready to share.
-- **A home screen widget** with your total for this month, this year or all time.
-- **Receipts shared from other apps,** and backups that also work with the iPhone version.
+| Did yours vote for it? | Who held the seat then? |
+|:---:|:---:|
+| <img src="images/android/5-votes.png" width="400" alt="The law behind the Retail Delivery Fee, with one no vote and one yes vote highlighted in red"> | <img src="images/android/6-who-voted.png" width="400" alt="The votes on the ammunition excise tax, including the representative who held the seat at the time"> |
+
+### Warns you about what's next
+
+See the tax changes coming in 2027 for your city and statewide, and what your own receipts would cost at the new rates. You can turn on reminders a week and a day before each change.
+
+<p align="center"><img src="images/android/8-changes.png" width="400" alt="Wheat Ridge's sales tax on $100 rising from $8.00 to $9.75 in January 2027 and $10.08 in July 2027"></p>
+
+### Adds it all up
+
+See your total by month or year, what each tax has cost you, and which months cost the most. A home screen widget keeps your total for this month, this year or all time in view.
+
+| What did each tax cost you? | How much did you pay in May? |
+|:---:|:---:|
+| <img src="images/android/9-each-tax.png" width="400" alt="Each tax added since 2008 and what it cost across the sample receipts, with an image made for sharing"> | <img src="images/android/10-months.png" width="400" alt="A chart of the tax paid in each month of 2026, using sample receipts"> |
+
+### Lets you say thanks
+
+Make a sarcastic thank-you image for the legislators who backed a tax, or the governor who signed it. Images never show the store, date or items on your receipts, and nothing is posted unless you share it.
+
+| Send them your thanks | And list every gift |
+|:---:|:---:|
+| <img src="images/android/11a-thank-you.png" width="400" alt="A sample thank-you image addressed to a senator and a representative"> | <img src="images/android/11b-thank-you-laws.png" width="400" alt="The next image in the set, listing three laws and how each legislator voted or sponsored"> |
+
+### Backs up your receipts
+
+Save a backup file wherever you choose and restore it on another phone. The same file works with the iPhone version.
 
 ## What's different from the iPhone
 
