@@ -6,7 +6,9 @@ TaxWidget is an iPhone/iPad app that reads a receipt and splits the tax between 
 
 Using Android? See [TaxWidget for Android](README-Android.md).
 
-> **Beta status:** the first test version is with Apple for review. The public TestFlight link will be posted here once testing opens. This page shows the next version: statewide coverage, the personal and small business tag, and the software notice aren't in the first test version.
+> **Beta:** [install TaxWidget for iOS with TestFlight](https://testflight.apple.com/join/JXJNwWAd), Apple's free app for trying out beta versions.
+>
+> Testers get build 1 for now, which covers 17 cities. This page shows build 2, which adds statewide coverage, the personal and small business tag, and the software notice. It isn't open to public testers yet.
 
 <p align="center"><img src="images/ios/1-overview.png" width="560" alt="TaxWidget's home screen: $101.63 in taxes on four sample receipts, personal and small business, split by who got it, with a Home Screen widget beside it"></p>
 
