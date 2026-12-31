@@ -64,7 +64,7 @@ Tax rates, laws, votes and election results come from public records, mainly the
 
 ## Your privacy
 
-Your receipts are read on your iPhone. There are no accounts, ads or tracking, and your receipts aren't sent to the developer. Read the [iOS privacy policy](README.md).
+Your receipts are read on your iPhone. There are no accounts, ads or tracking, and your receipts aren't sent to the developer. Read the [iOS privacy policy](PRIVACY-iOS.md).
 
 ## Good to know
 

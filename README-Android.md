@@ -4,7 +4,7 @@
 
 TaxWidget reads a receipt and splits the sales tax between the state, county, city and special districts that got it. It also shows the state charges added on top, and the ones already inside the price of gas.
 
-Using an iPhone? See [TaxWidget for iOS](ABOUT-iOS.md).
+Using an iPhone? See [TaxWidget for iOS](README-iOS.md).
 
 > **Early test version:** there's no download yet. When there is one, it will be linked here.
 
