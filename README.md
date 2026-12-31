@@ -1,5 +1,7 @@
 # TaxWidget iOS Privacy Policy
 
+New here? [See what TaxWidget does](ABOUT.md).
+
 *Last updated: December 30, 2026*
 
 TaxWidget reads your Colorado receipts on your iPhone and shows which governments got your tax money. 
