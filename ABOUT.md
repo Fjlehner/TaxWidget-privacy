@@ -4,7 +4,7 @@
 
 Pick your phone:
 
-| | What it does | Privacy policy |
+| | OS/Hardware | Privacy policy |
 |---|---|---|
 | **iPhone** | [TaxWidget for iOS](README-iOS.md) | [iOS privacy policy](PRIVACY-iOS.md) |
 | **Android** | [TaxWidget for Android](README-Android.md) | [Android privacy policy](PRIVACY-Android.md) |
