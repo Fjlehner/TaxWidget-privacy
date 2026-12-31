@@ -4,7 +4,7 @@
 
 TaxWidget is an iPhone app that reads a receipt and splits the tax between the state, county, city and special districts that got it. Then it shows how the rates have changed since 2008, which law or ballot measure changed them, and how your own state legislators voted.
 
-Using Android? See [TaxWidget for Android](ABOUT-Android.md).
+Using Android? See [TaxWidget for Android](Readme-Android.md).
 
 > **Beta status:** the first test version is with Apple for review. The public TestFlight link will be posted here once testing opens.
 
