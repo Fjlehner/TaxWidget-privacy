@@ -34,16 +34,21 @@ For the state charges it covers, TaxWidget shows when each one started, what bro
 
 <p align="center"><img src="images/android/5-law.png" width="400" alt="The law behind the Firearms and Ammunition Excise Tax, with the House, Senate and voter results"></p>
 
-## Not on Android yet
+Pick your state House and Senate districts, and it also shows how your own legislators voted, and who held the seat before them.
 
-The iPhone version does more. Android doesn't yet have:
+### And more
 
-- Comparisons with earlier years
-- How your own legislators voted
-- Coming tax changes and reminders
-- Totals by month or year
-- The Home Screen widget
-- Sharing receipts from other apps, backups and thank-you images
+- **What changed:** compare a receipt with any earlier year back to 2008, with what inflation did to $100.
+- **Coming tax changes** for your city, with reminders a week and a day before if you want them.
+- **Totals by month and year,** and what each tax has cost you.
+- **Thank-you images** for the politicians who backed these laws, ready to share.
+- **A home screen widget** with your total for this month, this year or all time.
+- **Receipts shared from other apps,** and backups that also work with the iPhone version.
+
+## What's different from the iPhone
+
+- On newer iPhones, Apple's on-device AI helps sort items into types. Android doesn't have that, so check the item types yourself.
+- Scanning uses your phone's own camera app instead of a document scanner.
 
 ## Cities covered so far
 
