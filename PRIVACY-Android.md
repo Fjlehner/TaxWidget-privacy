@@ -1,6 +1,8 @@
 # TaxWidget Android Privacy Policy
 
-New here? [See what TaxWidget for Android does](ABOUT-Android.md). Using an iPhone? Read the [iOS privacy policy](README.md).
+New here? [See what TaxWidget for Android does](ABOUT-Android.md). 
+
+Using an iPhone? Read the [iOS privacy policy](README.md).
 
 *Last updated: December 30, 2026*
 
