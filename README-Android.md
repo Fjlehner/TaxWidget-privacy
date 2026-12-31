@@ -6,7 +6,7 @@ TaxWidget reads a receipt and splits the sales tax between the state, county, ci
 
 Using an iPhone? See [TaxWidget for iOS](README-iOS.md).
 
-> **Early test version:** there's no download yet. When there is one, it will be linked here.
+> **Beta:** [download TaxWidget for Android](https://github.com/Fjlehner/TaxWidget/releases/latest), then see [how to install it](#install-it).
 
 <p align="center"><img src="images/android/1-overview.png" width="560" alt="TaxWidget's Android home screen: a tax change coming to Wheat Ridge and $123.54 in taxes on six sample receipts, personal and small business, with a home screen widget beside it"></p>
 
@@ -92,6 +92,21 @@ Some places have more detail than others:
 - **Cities that collect their own sales tax:** outside the list above, their exemptions and most of their 2027 rates aren't confirmed yet, and the app says so.
 - **Not included:** lodging taxes, and outside the list above, special city taxes such as those on marijuana or restaurants, and some shopping center charges. The edges of a few fire districts aren't confirmed.
 
+## Install it
+
+TaxWidget isn't in the Google Play Store. You need Android 9 or later on a 64-bit ARM phone, which covers most recent ones. It doesn't need Google Play services.
+
+1. On your phone, open the [latest release](https://github.com/Fjlehner/TaxWidget/releases/latest) and download the file ending in `.apk`.
+2. Open it. Android may ask you to allow installs from your browser or files app.
+
+**To get updates,** add `https://github.com/Fjlehner/TaxWidget` to [Obtainium](https://obtainium.imranr.dev/), a free app that watches for new releases. You can also download each new version yourself and install it over the old one, which keeps your receipts.
+
+**To check a download,** compare it with the SHA-256 on its release page. Every version is signed with the certificate that has this SHA-256 fingerprint:
+
+```text
+41:AC:43:76:7C:E0:8F:78:52:EC:0A:70:A0:E3:AB:4B:F6:CF:84:12:97:CF:FC:44:6B:F3:E6:4B:C8:5B:A2:45
+```
+
 ## Where the facts come from
 
 Tax rates, laws, votes and election results come from public records, mainly the Colorado Department of Revenue, the Colorado General Assembly and the cities themselves, with some from news reports. The app links to its sources. When something couldn't be confirmed, it says so.
@@ -102,10 +117,9 @@ Your receipts are read on your phone. There are no accounts, ads or tracking, an
 
 ## Good to know
 
-- It needs Android 9 or later on a 64-bit ARM phone, which covers most recent ones. It doesn't need Google Play services.
 - It tracks the taxes on what you buy, for yourself or a small business. It doesn't track expenses or deductions, or file tax returns.
 - Receipts don't always show every tax. Some, such as the state's cigarette and nicotine taxes, are built into the price. TaxWidget names those without guessing an amount.
-- It's an early version, so expect mistakes. Check anything important against the official source.
+- It's a beta, so expect mistakes. Check anything important against the official source.
 - The [code](https://github.com/Fjlehner/TaxWidget) is open source.
 
 Found a mistake? [Open an issue](https://github.com/Fjlehner/TaxWidget-privacy/issues). Issues are public, so please don't include receipts or personal information.
