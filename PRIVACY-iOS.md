@@ -4,14 +4,14 @@ New here? [See what TaxWidget for iOS does](README-iOS.md).
 
 Using Android? Read the [Android privacy policy](PRIVACY-Android.md).
 
-*Last updated: December 30, 2026*
+*Last updated: December 31, 2026*
 
 TaxWidget reads your Colorado receipts on your iPhone and shows which governments got your tax money. 
 It has no accounts, ads or tracking, and it doesn't send your receipts to the developer or anyone else.
 
 ## What stays on your iPhone
 
-- **Receipts you save:** the store, date, city, items, prices, taxes and other government charges.
+- **Receipts you save:** the store, date, city, items, prices, taxes and other government charges, and whether you tagged it personal or small business.
 - **Your choices:** your city, your state legislative districts, and whether reminders are on.
 - **Your totals,** for the Home Screen widget.
 

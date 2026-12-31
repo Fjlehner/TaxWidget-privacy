@@ -8,7 +8,7 @@ Using an iPhone? See [TaxWidget for iOS](README-iOS.md).
 
 > **Early test version:** there's no download yet. When there is one, it will be linked here.
 
-<p align="center"><img src="images/android/1-overview.png" width="560" alt="TaxWidget's Android home screen: a tax change coming to Wheat Ridge and $123.54 in taxes on six sample receipts, with a home screen widget beside it"></p>
+<p align="center"><img src="images/android/1-overview.png" width="560" alt="TaxWidget's Android home screen: a tax change coming to Wheat Ridge and $123.54 in taxes on six sample receipts, personal and small business, with a home screen widget beside it"></p>
 
 ## What it does
 
@@ -18,9 +18,9 @@ Take a picture of a receipt, choose a photo or PDF, share one from another app, 
 
 You can fix anything it got wrong before saving.
 
-| Every receipt, broken down | Fix anything it misread |
+| Every receipt, broken down | Personal or small business? |
 |:---:|:---:|
-| <img src="images/android/2-receipt.png" width="400" alt="A sample Denver receipt with $82.57 in taxes, split between the state, the city and two districts"> | <img src="images/android/4-check.png" width="400" alt="The screen for checking a sample gas receipt: store, city, date, gallons, tax and total"> |
+| <img src="images/android/2-receipt.png" width="400" alt="A sample Denver receipt with $82.57 in taxes, split between the state, the city and two districts"> | <img src="images/android/4-check.png" width="400" alt="The screen for checking a sample receipt: store, city, date, the small business tag, items, tax and total"> |
 
 ### Finds the taxes inside your gas price
 
@@ -44,7 +44,7 @@ Pick your state House and Senate districts, with no address needed. For the stat
 
 ### Warns you about what's next
 
-See the tax changes coming in 2027 for your city and statewide, and what your own receipts would cost at the new rates. You can turn on reminders a week and a day before each change.
+See the tax changes coming in 2027 for your city and statewide, and what your own receipts would cost at the new rates. If a 2026 receipt has computer software on it, the app shows what the state's 2.9% sales tax would add from January 1, 2027. You can turn on reminders a week and a day before each change.
 
 <p align="center"><img src="images/android/8-changes.png" width="400" alt="Wheat Ridge's sales tax on $100 rising from $8.00 to $9.75 in January 2027 and $10.08 in July 2027"></p>
 
@@ -55,6 +55,12 @@ See your total by month or year, what each tax has cost you, and which months co
 | What did each tax cost you? | How much did you pay in May? |
 |:---:|:---:|
 | <img src="images/android/9-each-tax.png" width="400" alt="Each tax added since 2008 and what it cost across the sample receipts, with an image made for sharing"> | <img src="images/android/10-months.png" width="400" alt="A chart of the tax paid in each month of 2026, using sample receipts"> |
+
+### Keeps personal and small business apart
+
+Tag a receipt as personal or small business when you check it. Then see your totals, monthly chart, cost of each tax and thank-you images for one, the other or both. The home screen widget can do the same.
+
+<p align="center"><img src="images/android/12-small-business.png" width="400" alt="The home screen showing only small business receipts, beside a thank-you image that says my small business"></p>
 
 ### Lets you say thanks
 
@@ -73,9 +79,18 @@ Save a backup file wherever you choose and restore it on another phone. The same
 - On newer iPhones, Apple's on-device AI helps sort items into types. Android doesn't have that, so check the item types yourself.
 - Scanning uses your phone's own camera app instead of a document scanner.
 
-## Cities covered so far
+## All of Colorado
 
-Arvada, Aspen, Aurora, Boulder, Centennial, Colorado Springs, Denver, Fort Collins, Greeley, Lakewood, Longmont, Loveland, Pueblo, Thornton, Westminster, Wheat Ridge and Windsor.
+TaxWidget covers every Colorado city and town, plus the unincorporated parts of each county, using the state's published rates. Pick a place to see each tax charged there and what it exempts, with the Department of Revenue's own exemption letters.
+
+<p align="center"><img src="images/android/13-all-of-colorado.png" width="400" alt="The five sales taxes charged in Vail, with each one's rate and exemption letters"></p>
+
+Some places have more detail than others:
+
+- **Back to 2008, with who approved each local increase:** Arvada, Aspen, Aurora, Boulder, Centennial, Colorado Springs, Denver, Fort Collins, Greeley, Lakewood, Longmont, Loveland, Pueblo, Thornton, Westminster, Wheat Ridge and Windsor.
+- **Everywhere else:** local rates go back to 2022, and the reason for a local change usually says "not confirmed."
+- **Cities that collect their own sales tax:** outside the list above, their exemptions and most of their 2027 rates aren't confirmed yet, and the app says so.
+- **Not included:** lodging taxes, and outside the list above, special city taxes such as those on marijuana or restaurants, and some shopping center charges. The edges of a few fire districts aren't confirmed.
 
 ## Where the facts come from
 
@@ -88,12 +103,12 @@ Your receipts are read on your phone. There are no accounts, ads or tracking, an
 ## Good to know
 
 - It needs Android 9 or later on a 64-bit ARM phone, which covers most recent ones. It doesn't need Google Play services.
-- It tracks taxes on what you buy. It isn't for business expenses or filing tax returns.
+- It tracks the taxes on what you buy, for yourself or a small business. It doesn't track expenses or deductions, or file tax returns.
 - Receipts don't always show every tax. Some, such as the state's cigarette and nicotine taxes, are built into the price. TaxWidget names those without guessing an amount.
 - It's an early version, so expect mistakes. Check anything important against the official source.
 - The [code](https://github.com/Fjlehner/TaxWidget) is open source.
 
-Found a mistake, or want your city added? [Open an issue](https://github.com/Fjlehner/TaxWidget-privacy/issues). Issues are public, so please don't include receipts or personal information.
+Found a mistake? [Open an issue](https://github.com/Fjlehner/TaxWidget-privacy/issues). Issues are public, so please don't include receipts or personal information.
 
 ---
 

@@ -4,16 +4,16 @@ New here? [See what TaxWidget for Android does](README-Android.md).
 
 Using an iPhone? Read the [iOS privacy policy](PRIVACY-iOS.md).
 
-*Last updated: December 30, 2026*
+*Last updated: December 31, 2026*
 
 TaxWidget reads your Colorado receipts on your Android phone and shows which governments got your tax money.
 It has no accounts, ads or tracking, and it doesn't have Android's internet permission, so it can't send your receipts to the developer or anyone else.
 
 ## What stays on your phone
 
-- **Receipts you save:** the store, date, city, items, prices, gallons of fuel, taxes and other government charges.
+- **Receipts you save:** the store, date, city, items, prices, gallons of fuel, taxes and other government charges, and whether you tagged it personal or small business.
 - **Your choices:** your state House and Senate districts, if you pick them, the city you follow for tax changes, and whether you want reminders. TaxWidget doesn't ask for your address or location.
-- **Totals for the home screen widget:** amounts and the names of the governments that got them. They don't include stores, dates or items. Anyone who can see your home screen can see the widget.
+- **Totals for the home screen widget:** amounts and the names of the governments that got them, for all your receipts and for each tag. They don't include stores, dates or items. Anyone who can see your home screen can see the widget.
 
 They're kept in the app's private storage.
 
