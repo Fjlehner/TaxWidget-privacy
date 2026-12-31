@@ -56,16 +56,31 @@ The Home Screen widget's totals, and any shared receipt still waiting to be adde
 
 Backup files and images you saved or shared elsewhere have to be deleted there.
 
-## Feedback form
+## Contacting the developer
 
-The [feedback form](https://docs.google.com/forms/d/e/1FAIpQLSc7H9sAro3C6HwTCr8e5tagX2u8ehcqfQTK7Il7Is0xuiSMGw/viewform) is a Google Form that opens in your browser. It's optional and separate from the app, which adds nothing to it. The developer gets the answers you type, such as your phone model, and your email address only if you enter it. They're used to fix and improve TaxWidget and to reply to you. Google stores them, and [Google's privacy policy](https://policies.google.com/privacy) covers how it handles them.
+You never have to contact the developer to use TaxWidget. If you do, this section covers what you send. Both options below open outside the app, and TaxWidget doesn't add your receipts or anything else to them.
+
+**The [feedback form](https://docs.google.com/forms/d/e/1FAIpQLSc7H9sAro3C6HwTCr8e5tagX2u8ehcqfQTK7Il7Is0xuiSMGw/viewform)** is a Google Form. You don't need an account.
+
+- **What it asks for:** which app you're testing and what happened. You can also add the topic, a receipt's city, date and tax, your phone model, your iOS or Android version, your TaxWidget version, and an email address if you want a reply.
+- **What the developer gets:** the answers you enter and when you sent them. The form isn't set to collect your name, email address or Google account automatically.
+- **Who can see it:** the developer. Answers aren't posted publicly.
+- **Who stores it:** Google, under [its own privacy policy](https://policies.google.com/privacy).
+
+**[GitHub issues](https://github.com/Fjlehner/TaxWidget-privacy/issues)** are public, and you need a GitHub account to open one.
+
+- **What's shared:** your GitHub username, whatever you write or attach, and when you posted it.
+- **Who can see it:** anyone, including search engines. Others can copy an issue, so it may stay around even if it's edited or removed later.
+- **Who stores it:** GitHub, under [its own privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+The developer uses what you send to answer you and to fix and improve TaxWidget. Please don't include receipts, backup files, names, home addresses or card numbers in either one.
 
 ## Children
 
-TaxWidget isn't directed at children, and the developer doesn't collect information from them.
+TaxWidget isn't directed at children, and the developer doesn't knowingly collect information from them, including through the feedback form or GitHub.
 
 ## Changes and questions
 
 Changes to this policy will be posted here with a new date.
 
-For questions, use the [feedback form](https://docs.google.com/forms/d/e/1FAIpQLSc7H9sAro3C6HwTCr8e5tagX2u8ehcqfQTK7Il7Is0xuiSMGw/viewform). You can also open an issue in this GitHub repository. Issues are public, so please don't include receipts or personal information.
+For questions, see [Contacting the developer](#contacting-the-developer).
