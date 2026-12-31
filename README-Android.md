@@ -6,7 +6,7 @@ TaxWidget reads a receipt and splits the sales tax between the state, county, ci
 
 Using an iPhone? See [TaxWidget for iOS](README-iOS.md).
 
-> **Beta:** [download TaxWidget for Android](https://github.com/Fjlehner/TaxWidget/releases/latest), then see [how to install it](#install-it).
+> **Beta:** [install TaxWidget for Android with Obtainium](#with-obtainium-gets-updates).
 
 <p align="center"><img src="images/android/1-overview.png" width="560" alt="TaxWidget's Android home screen: a tax change coming to Wheat Ridge and $123.54 in taxes on six sample receipts, personal and small business, with a home screen widget beside it"></p>
 
