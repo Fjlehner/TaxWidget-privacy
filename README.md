@@ -1,6 +1,6 @@
 # TaxWidget iOS Privacy Policy
 
-New here? [See what TaxWidget does](ABOUT.md).
+New here? [See what TaxWidget for iOS does](ABOUT.md).
 
 *Last updated: December 30, 2026*
 
