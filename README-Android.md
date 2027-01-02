@@ -16,7 +16,7 @@ Using an iPhone? See [TaxWidget for iOS](README-iOS.md).
 
 Take a picture of a receipt, choose a photo or PDF, share one from another app, or type it in. TaxWidget checks the tax you were charged against the rates on that date. Charges the state formally calls fees, such as the Retail Delivery Fee, are shown on their own. In its own wording, the app strikes out that word and adds another: ~~fee~~ tax.
 
-You can fix anything it got wrong before saving.
+The app adds up the items, tax and charges, and says when they don't match the total on the receipt. You can fix anything it got wrong before saving.
 
 | Every receipt, broken down | Personal or small business? |
 |:---:|:---:|
@@ -28,6 +28,10 @@ Gas and diesel are taxed by the gallon, and most receipts don't list it. TaxWidg
 
 <p align="center"><img src="images/android/3-fuel.png" width="400" alt="A sample gas receipt with $6.04 in taxes inside a $44.99 purchase"></p>
 
+### Covers bills, rentals and registrations
+
+TaxWidget also looks for the state charges on phone bills (911, 988 and disability access surcharges), utility bills (the Energy Assistance System Benefit Charge), vehicle registrations, rental cars, tires, paint and prepaid phone cards. Each one comes with its law, alleged purpose and votes where records exist. If a scan misses one, tap **Add a state charge**. These have only been tested with made-up bills, so check yours line by line.
+
 ### Shows why you're paying more
 
 Compare a receipt with any earlier year back to 2008: same items, same prices, different taxes. Each change comes with its start date, what brought it about, its alleged purpose and a source. Lost buying power from inflation is shown separately.
@@ -36,7 +40,7 @@ Compare a receipt with any earlier year back to 2008: same items, same prices, d
 
 ### Tells you who voted for it
 
-Pick your state House and Senate districts, with no address needed. For the state laws it covers, TaxWidget shows how your senator and representative voted, whether they sponsored the bill, and which governor signed it. If yours wasn't in office yet, it shows who held the seat. For local taxes, it shows what voters decided and, where records were found, how the city council or county board voted.
+Pick your state House and Senate districts, with no address needed. For the state laws it covers, TaxWidget shows how your senator and representative voted, whether they sponsored the bill, and which governor signed it. It also says whether they were appointed or elected, and how many votes they won by. If yours wasn't in office yet, it shows who held the seat. For local taxes, it shows what voters decided and, where records were found, how the city council or county board voted.
 
 | Did yours vote for it? | Who held the seat then? |
 |:---:|:---:|
@@ -73,6 +77,13 @@ Make a sarcastic thank-you image for the legislators who backed a tax, or the go
 ### Backs up your receipts
 
 Save a backup file wherever you choose and restore it on another phone. The same file works with the iPhone version.
+
+## Coming in the next version
+
+These aren't in version 0.1.3:
+
+- **Tax lines such as Tax A and Tax B:** some receipts split the sales tax by rate. TaxWidget will show what each line was charged on and who got it. In Fort Collins, for example, beer pays both lines and groceries pay only one.
+- **Alcohol:** beer, wine and spirits will have their own item type. TaxWidget will also name the state's Liquor Tax, which is hidden in the price.
 
 ## What's different from the iPhone
 

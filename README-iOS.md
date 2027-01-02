@@ -62,6 +62,17 @@ Make a sarcastic thank-you image for the legislators who backed a tax, or the go
 |:---:|:---:|
 | <img src="images/ios/8a-thank-you.png" width="400" alt="A sample thank-you image addressed to a senator and a representative"> | <img src="images/ios/8b-thank-you-laws.png" width="400" alt="The next image in the set, listing three laws and how each legislator voted or sponsored"> |
 
+## Coming in build 3
+
+These aren't in TestFlight yet:
+
+- **More state charges:** phone bills (911, 988 and disability access surcharges), utility bills (the Energy Assistance System Benefit Charge), vehicle registrations, rental cars, tires, paint and prepaid phone cards. Each comes with its law, alleged purpose and votes where records exist.
+- **Easier to check:** the review screen will show the subtotal before tax and the total with taxes, and say when they don't match the receipt.
+- **Tax lines such as Tax A and Tax B:** some receipts split the sales tax by rate. TaxWidget will show what each line was charged on and who got it. In Fort Collins, for example, beer pays both lines and groceries pay only one.
+- **Alcohol:** beer, wine and spirits will have their own item type. TaxWidget will also name the state's Liquor Tax, which is hidden in the price.
+- **How they got the seat:** whether a legislator was appointed or elected, and how many votes they won by.
+- **Better scanning:** tilted receipts, savings lines, and downloaded games and software.
+
 ## All of Colorado
 
 TaxWidget covers every Colorado city and town, plus the unincorporated parts of each county, using the state's published rates. Pick a place to see each tax charged there and what it exempts, with the Department of Revenue's own exemption letters.
