@@ -16,11 +16,17 @@ Using an iPhone? See [TaxWidget for iOS](README-iOS.md).
 
 Take a picture of a receipt, choose a photo or PDF, share one from another app, or type it in. TaxWidget checks the tax you were charged against the rates on that date. Charges the state formally calls fees, such as the Retail Delivery Fee, are shown on their own. In its own wording, the app strikes out that word and adds another: ~~fee~~ tax.
 
-The app adds up the items, tax and charges, and says when they don't match the total on the receipt. You can fix anything it got wrong before saving.
+The review screen shows the subtotal before tax and the total with taxes, and says when they don't match the receipt. You can fix anything it got wrong before saving.
 
 | Every receipt, broken down | Personal or small business? |
 |:---:|:---:|
 | <img src="images/android/2-receipt.png" width="400" alt="A sample Denver receipt with $82.57 in taxes, split between the state, the city and two districts"> | <img src="images/android/4-check.png" width="400" alt="The screen for checking a sample receipt: store, city, date, the small business tag, items, subtotal, tax and charges"> |
+
+Some receipts split the sales tax into lines such as Tax A and Tax B. TaxWidget shows what each line was charged on and who got it. In Fort Collins, for example, beer pays both lines and groceries pay only one. Beer, wine and spirits have their own item type, and the app names the state's Liquor Tax, which is hidden in the price.
+
+| What are Tax A and Tax B? | Does it match your receipt? |
+|:---:|:---:|
+| <img src="images/android/14-tax-lines.png" width="400" alt="A sample grocery receipt with Tax A charged on everything and Tax B only on alcohol, with who got each one"> | <img src="images/android/15-does-it-match.png" width="400" alt="The screen for checking a sample receipt, with the subtotal before tax, two tax lines and the total with taxes"> |
 
 ### Finds the taxes inside your gas price
 
@@ -30,7 +36,9 @@ Gas and diesel are taxed by the gallon, and most receipts don't list it. TaxWidg
 
 ### Covers bills, rentals and registrations
 
-TaxWidget covers more than sales tax. It also looks for the Specific Ownership Tax and registration ~~fees~~ taxes on vehicles, surcharges on phone bills (911, 988 and telephone disability access), the Energy Assistance System Benefit Charge on utility bills, ~~fees~~ taxes on rental cars and tires, the paint stewardship assessment, and charges on prepaid phone service. Each one comes with its law, alleged purpose and votes where records exist. If a scan misses one, tap **Add a state charge**. These have only been tested with made-up bills, so check yours line by line.
+TaxWidget covers more than sales tax. It also looks for the Specific Ownership Tax and registration ~~fees~~ taxes on vehicles, surcharges on phone bills (911, 988 and telephone disability access), the Energy Assistance System Benefit Charge on utility bills, ~~fees~~ taxes on rental cars and tires, the paint stewardship assessment, and charges on prepaid phone service. Each one is grouped by what the state calls it, and comes with its law, alleged purpose and votes where records exist. If a scan misses one, tap **Add another tax or charge**. These have only been tested with made-up bills, so check yours line by line.
+
+<p align="center"><img src="images/android/16-registration.png" width="400" alt="A sample vehicle registration with $407.13 in taxes and surcharges"></p>
 
 ### Shows why you're paying more
 
@@ -79,20 +87,6 @@ Make a sarcastic thank-you image for the legislators who backed a tax, or the go
 ### Backs up your receipts
 
 Save a backup file wherever you choose and restore it on another phone. The same file works with the iPhone version.
-
-## Coming in the next version
-
-These aren't in version 0.1.3:
-
-- **Colorado's own names:** each tax or charge will be grouped by what the state calls it, such as Specific Ownership Tax, excise tax, fees, surcharges, charges or assessments.
-- **Tax lines such as Tax A and Tax B:** some receipts split the sales tax by rate. TaxWidget will show what each line was charged on and who got it. In Fort Collins, for example, beer pays both lines and groceries pay only one.
-- **Alcohol:** beer, wine and spirits will have their own item type. TaxWidget will also name the state's Liquor Tax, which is hidden in the price.
-
-| What are Tax A and Tax B? | Does it match your receipt? |
-|:---:|:---:|
-| <img src="images/android/14-tax-lines.png" width="400" alt="A sample grocery receipt with Tax A charged on everything and Tax B only on alcohol, with who got each one"> | <img src="images/android/15-does-it-match.png" width="400" alt="The screen for checking a sample receipt, with the subtotal before tax, two tax lines and the total with taxes"> |
-
-<p align="center"><img src="images/android/16-registration.png" width="400" alt="A sample vehicle registration with $407.13 in taxes and surcharges"></p>
 
 ## What's different from the iPhone
 

@@ -38,6 +38,8 @@ The [install steps](README-Android.md#install-it) have pictures.
 
 **Obtainium doesn't show an update.** Pull down on its list to check again. If the version still looks wrong, remove TaxWidget from Obtainium's list and [add it again](README-Android.md#with-obtainium-gets-updates). Leave **Uninstall from device** off, so your receipts stay.
 
+**I don't see tax lines such as Tax A and Tax B, or an item type for alcohol.** Those came in version 0.1.4. Check for an update in Obtainium, or download the [latest release](https://github.com/Fjlehner/TaxWidget/releases/latest).
+
 ## Scanning a receipt
 
 **"No text was found."** Lay the receipt flat in good light, fill the frame with it, and avoid shadows and glare. If it's faded, choose **Enter by hand**.
@@ -52,7 +54,7 @@ The [install steps](README-Android.md#install-it) have pictures.
 
 **The total doesn't match the receipt.** Compare the items, sales tax and charges with the receipt, and fix whatever is different. A discount or a missed item is often the reason. The app adds them up for you on **iOS** (build 3 or later) and **Android** (version 0.1.3 or later).
 
-**A charge on my phone bill, utility bill or registration is missing.** On the review screen, tap **Add another tax or charge** and enter it. On **Android** 0.1.3, it's called **Add a state charge**. If you don't see either one, update the app: you need **iOS** build 3 or later, or **Android** 0.1.3 or later.
+**A charge on my phone bill, utility bill or registration is missing.** On the review screen, tap **Add another tax or charge** and enter it. If you don't see it, update the app: you need **iOS** build 3 or later, or **Android** 0.1.4 or later.
 
 **The camera doesn't open.**
 - **iOS:** open **Settings**, find TaxWidget, and turn on **Camera**.
