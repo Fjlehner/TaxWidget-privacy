@@ -4,7 +4,7 @@ New here? [See what TaxWidget for Android does](README-Android.md).
 
 Using an iPhone? Read the [iOS privacy policy](PRIVACY-iOS.md).
 
-*Last updated: December 31, 2026*
+*Last updated: January 1, 2027*
 
 TaxWidget reads your Colorado receipts on your Android phone and shows which governments got your tax money.
 It has no accounts, ads or tracking, and it doesn't have Android's internet permission, so it can't send your receipts to the developer or anyone else.
@@ -49,7 +49,11 @@ TaxWidget doesn't ask for your camera, photos or location. To add a receipt, you
 
 ## Crash reports
 
-TaxWidget doesn't collect crash reports. Your phone may keep its own record of a crash, and its maker's privacy policy covers that. The developer only sees a report if you send one.
+TaxWidget doesn't collect crash reports. Your phone may keep its own record of a crash, and its maker's privacy policy covers that. If you didn't install TaxWidget from Google Play, the developer only sees a report if you send one.
+
+**If you install it from Google Play,** Google gives the developer crash reports and app performance information from people who have agreed to share usage and diagnostics data with Google. It can include your phone model, your Android and TaxWidget versions, and the part of the app that failed. Your phone sends this to Google, not TaxWidget. You can [turn that sharing off](https://support.google.com/android/answer/6078260) in your phone's settings.
+
+Google Play also gives the developer statistics, such as how many people installed the app, by country and phone model. Google handles all of this under [its own privacy policy](https://policies.google.com/privacy).
 
 ## Deleting your data
 
@@ -57,7 +61,7 @@ Open a receipt and tap **Delete receipt**. Uninstalling the app removes all of i
 
 ## Contacting the developer
 
-You never have to contact the developer to use TaxWidget. If you do, this section covers what you send. Both options below open outside the app, and TaxWidget doesn't add your receipts or anything else to them.
+You never have to contact the developer to use TaxWidget. If you do, this section covers what you send. Everything below happens outside the app, and TaxWidget doesn't add your receipts or anything else to it.
 
 **The [feedback form](https://docs.google.com/forms/d/e/1FAIpQLSc7H9sAro3C6HwTCr8e5tagX2u8ehcqfQTK7Il7Is0xuiSMGw/viewform)** is a Google Form. You don't need an account.
 
@@ -72,11 +76,18 @@ You never have to contact the developer to use TaxWidget. If you do, this sectio
 - **Who can see it:** anyone, including search engines. Others can copy an issue, so it may stay around even if it's edited or removed later.
 - **Who stores it:** GitHub, under [its own privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-The developer uses what you send to answer you and to fix and improve TaxWidget. Please don't include receipts, backup files, names, home addresses or card numbers in either one.
+**The [testers' Google Group](https://groups.google.com/g/colorado-taxwidget-testers)** is only for people who want to test TaxWidget through Google Play. You need a Google account to join.
+
+- **What the developer gets:** your email address, the name on your group profile and the date you joined. If you send feedback through Google Play, the developer gets that too.
+- **Who can see it:** the developer. The group is set so other members can't see the member list.
+- **What it's for:** giving you access to the test and sending you messages about it. You can leave the group at any time.
+- **Who stores it:** Google, under [its own privacy policy](https://policies.google.com/privacy).
+
+The developer uses what you send to answer you and to fix and improve TaxWidget. Please don't include receipts, backup files, names, home addresses or card numbers in any of them.
 
 ## Children
 
-TaxWidget isn't directed at children, and the developer doesn't knowingly collect information from them, including through the feedback form or GitHub.
+TaxWidget isn't directed at children, and the developer doesn't knowingly collect information from them, including through the feedback form, GitHub or the testers' group.
 
 ## Changes and questions
 
