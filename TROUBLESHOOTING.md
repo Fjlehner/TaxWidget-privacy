@@ -34,7 +34,7 @@ The [install steps](README-Android.md#install-it) have pictures.
 
 **I tapped Install in Obtainium and nothing happened.** If you just allowed Obtainium to install apps, go back and tap **Install** once more.
 
-**Obtainium mentions a rate limit.** GitHub limits how often you can check for updates. Wait an hour and try again.
+**Obtainium mentions a rate limit.** GitHub limits how often updates can be checked from one internet address, which you may share with other people. Switch between Wi-Fi and mobile data, or turn off your VPN, and try again. Otherwise, wait an hour, or download the [latest release](https://github.com/Fjlehner/TaxWidget/releases/latest) yourself and install it over the old version. Your receipts stay.
 
 **Obtainium doesn't show an update.** Pull down on its list to check again. If the version still looks wrong, remove TaxWidget from Obtainium's list and [add it again](README-Android.md#with-obtainium-gets-updates). Leave **Uninstall from device** off, so your receipts stay.
 
