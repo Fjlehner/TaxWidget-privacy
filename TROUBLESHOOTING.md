@@ -50,7 +50,7 @@ The [install steps](README-Android.md#install-it) have pictures.
 
 **The total doesn't match the receipt.** Compare the items, sales tax and charges with the receipt, and fix whatever is different. A discount or a missed item is often the reason. The app adds them up for you on **Android** (version 0.1.3 or later) and, soon, **iOS** (build 3).
 
-**A charge on my phone bill, utility bill or registration is missing.** Tap **Add a state charge** on the review screen and enter it. This works on **Android** (version 0.1.3 or later) and, soon, **iOS** (build 3).
+**A charge on my phone bill, utility bill or registration is missing.** Tap **Add a state charge** (**Add another tax or charge** in newer versions) on the review screen and enter it. This works on **Android** (version 0.1.3 or later) and, soon, **iOS** (build 3).
 
 **The camera doesn't open.**
 - **iOS:** open **Settings**, find TaxWidget, and turn on **Camera**.

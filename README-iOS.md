@@ -1,6 +1,6 @@
 # TaxWidget for iOS
 
-**See where the sales tax on your Colorado receipts goes, what changed, and who approved it.**
+**See where the sales tax and the other taxes and charges on your Colorado receipts go, what changed, and who approved them.**
 
 TaxWidget is an iPhone/iPad app that reads a receipt and splits the tax between the state, county, city and special districts that got it. Then it shows how the rates have changed since 2008, which law or ballot measure changed them, and how your own state legislators voted.
 
@@ -66,12 +66,21 @@ Make a sarcastic thank-you image for the legislators who backed a tax, or the go
 
 These aren't in TestFlight yet:
 
-- **More state charges:** phone bills (911, 988 and disability access surcharges), utility bills (the Energy Assistance System Benefit Charge), vehicle registrations, rental cars, tires, paint and prepaid phone cards. Each comes with its law, alleged purpose and votes where records exist.
+- **More than sales tax:** the Specific Ownership Tax and registration ~~fees~~ taxes on vehicles, surcharges on phone bills (911, 988 and telephone disability access), the Energy Assistance System Benefit Charge on utility bills, ~~fees~~ taxes on rental cars and tires, the paint stewardship assessment, and charges on prepaid phone service. Each comes with its law, alleged purpose and votes where records exist.
+- **Colorado's own names:** each tax or charge will be grouped by what the state calls it, such as Specific Ownership Tax, excise tax, fees, surcharges, charges or assessments.
 - **Easier to check:** the review screen will show the subtotal before tax and the total with taxes, and say when they don't match the receipt.
 - **Tax lines such as Tax A and Tax B:** some receipts split the sales tax by rate. TaxWidget will show what each line was charged on and who got it. In Fort Collins, for example, beer pays both lines and groceries pay only one.
 - **Alcohol:** beer, wine and spirits will have their own item type. TaxWidget will also name the state's Liquor Tax, which is hidden in the price.
 - **How they got the seat:** whether a legislator was appointed or elected, and how many votes they won by.
 - **Better scanning:** tilted receipts, savings lines, and downloaded games and software.
+
+| What are Tax A and Tax B? | Does it match your receipt? |
+|:---:|:---:|
+| <img src="images/ios/14-tax-lines.png" width="400" alt="A sample grocery receipt with Tax A charged on everything and Tax B only on alcohol, with who got each one"> | <img src="images/ios/15-does-it-match.png" width="400" alt="The screen for checking a sample receipt, with the subtotal before tax, two tax lines and the total with taxes"> |
+
+| What's in your registration? | Elected or appointed? |
+|:---:|:---:|
+| <img src="images/ios/16-registration.png" width="400" alt="A sample vehicle registration with $407.13 in taxes and surcharges"> | <img src="images/ios/17-elected-or-appointed.png" width="400" alt="The law behind an electric vehicle charge, with how each legislator voted and how they won their seat"> |
 
 ## All of Colorado
 

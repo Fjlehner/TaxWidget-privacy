@@ -1,6 +1,6 @@
 # TaxWidget
 
-**See where the taxes on your Colorado receipts go, and who approved them.**
+**See where the taxes, surcharges and other charges on your Colorado receipts and bills go, and who approved them.**
 
 Pick your phone:
 
