@@ -20,7 +20,9 @@ Help for both apps. Anything that applies to only one is labeled **iOS** or **An
 
 **It says the beta has expired.** Each test version works for 90 days. Open TestFlight and install the newest one.
 
-**It only covers 17 cities, or I can't tag receipts.** You have build 1. Open TestFlight and update to build 2 or later.
+**It only covers 17 cities, or I can't tag receipts.** You have build 1. Open TestFlight and update to the newest build.
+
+**I don't see subtotals, tax lines such as Tax A and Tax B, or charges on bills.** You have build 2 or earlier. Open TestFlight and update to build 3 or later.
 
 ## Installing and updating on Android
 
@@ -48,9 +50,9 @@ The [install steps](README-Android.md#install-it) have pictures.
 
 **The item type is wrong.** Tap the type to change it. The types use the Department of Revenue's names, and most everyday things are "Tangible personal property (general goods)."
 
-**The total doesn't match the receipt.** Compare the items, sales tax and charges with the receipt, and fix whatever is different. A discount or a missed item is often the reason. The app adds them up for you on **Android** (version 0.1.3 or later) and, soon, **iOS** (build 3).
+**The total doesn't match the receipt.** Compare the items, sales tax and charges with the receipt, and fix whatever is different. A discount or a missed item is often the reason. The app adds them up for you on **iOS** (build 3 or later) and **Android** (version 0.1.3 or later).
 
-**A charge on my phone bill, utility bill or registration is missing.** Tap **Add a state charge** (**Add another tax or charge** in newer versions) on the review screen and enter it. This works on **Android** (version 0.1.3 or later) and, soon, **iOS** (build 3).
+**A charge on my phone bill, utility bill or registration is missing.** On the review screen, tap **Add another tax or charge** and enter it. On **Android** 0.1.3, it's called **Add a state charge**. If you don't see either one, update the app: you need **iOS** build 3 or later, or **Android** 0.1.3 or later.
 
 **The camera doesn't open.**
 - **iOS:** open **Settings**, find TaxWidget, and turn on **Camera**.
